@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+sqlalchemy[asyncio]
+asyncpg
+bcrypt
+python-jose[cryptography]
+pydantic-settings
+email-validator
+google-auth
+requests
